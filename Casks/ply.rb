@@ -1,6 +1,6 @@
 cask "ply" do
-  version "1.1.2"
-  sha256 "6d1abd645ec88687d888ce54d0fc69bad155f64b9eae54593613cd89c9975e73"
+  version "1.1.3"
+  sha256 "4fdd005475f21cd020876abdf39a1322e9631c2f77796ea32e3602f5ef3b65ef"
 
   url "https://github.com/oracionlabs/Ply/releases/download/v#{version}/Ply-#{version}.zip"
   name "Ply"

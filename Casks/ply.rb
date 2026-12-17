@@ -1,6 +1,6 @@
 cask "ply" do
-  version "1.1.11"
-  sha256 "34175c386716ddd8af80e5df6b2b846459d8b9a8d78ac3b61f027422a4ed6d80"
+  version "1.1.12"
+  sha256 "2b7c9d60b772b9df39ef2db4aa3062befe07386a948c305ca5a8ca61372ce089"
 
   url "https://github.com/oracionlabs/Ply/releases/download/v#{version}/Ply-#{version}.zip"
   name "Ply"
@@ -13,7 +13,7 @@ cask "ply" do
   end
 
   depends_on macos: ">= :sequoia"
-  depends_on arch: :arm64
+  depends_on arch: [:arm64, :x86_64]
 
   app "Ply.app"
 
